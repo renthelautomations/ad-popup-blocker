@@ -1,0 +1,13 @@
+/* Hide leftover empty ad boxes. */
+ins.adsbygoogle,
+.adsbygoogle,
+[id^="google_ads_"],
+[id^="div-gpt-ad"],
+[data-ad-slot],
+[id^="taboola-"],
+.trc_related_container,
+.OUTBRAIN,
+iframe[src*="doubleclick.net"],
+iframe[src*="googlesyndication.com"] {
+  display: none !important;
+}

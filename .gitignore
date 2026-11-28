@@ -1,0 +1,5 @@
+dist/
+_metadata/
+.claude/
+.DS_Store
+node_modules/

@@ -1,0 +1,17 @@
+/* Common cookie consent banners. */
+#onetrust-banner-sdk, #onetrust-consent-sdk .onetrust-pc-dark-filter,
+#CybotCookiebotDialog, #CybotCookiebotDialogBodyUnderlay,
+#didomi-host,
+.qc-cmp2-container,
+.fc-consent-root,
+#usercentrics-root,
+.cky-consent-container, .cky-overlay,
+#cookie-law-info-bar,
+.osano-cm-window,
+#cmplz-cookiebanner-container,
+#truste-consent-track,
+.cc-window, .cc-banner,
+#cookiefirst-root,
+div[id^="sp_message_container_"] {
+  display: none !important;
+}

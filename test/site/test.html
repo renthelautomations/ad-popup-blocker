@@ -1,0 +1,16 @@
+<!doctype html><html><head><script>
+window.R = {};
+R.open = String(window.open('https://example.com/'));
+const f = document.createElement('iframe'); document.documentElement.appendChild(f);
+R.iframeOpen = String(f.contentWindow.open.call(window, 'https://example.com/'));
+R.notif = 'pending'; Notification.requestPermission().then(p => R.notif = p);
+</script></head>
+<body style="height:2000px">
+<div id="cookie" style="position:fixed;bottom:0;left:0;right:0;background:#eee">We use cookies for your privacy. <button onclick="R.cookie='rejected'">Reject all</button></div>
+<div id="wall" style="position:fixed;inset:0;z-index:999;background:#000;color:#fff">Please disable your ad blocker to continue</div>
+<script>
+const ov = document.createElement('div'); ov.style.cssText = 'position:fixed;z-index:2147483647;top:0;left:0;width:100px;height:100px'; document.documentElement.appendChild(ov); window.ov = ov;
+const form = document.createElement('form'); form.action = 'https://example.com/'; form.target = '_blank'; document.body.appendChild(form);
+R.formBefore = location.href;
+document.addEventListener('click', () => { if (window.armRedirect) location.href = 'https://example.com/'; });
+</script></body></html>
